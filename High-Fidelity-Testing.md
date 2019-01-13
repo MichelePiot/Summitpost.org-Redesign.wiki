@@ -10,5 +10,9 @@ The initial website first click test results:
 
 Results from this test show that users' clicks were sporadic and show users were unsure of where to go with low confidence in the correct area (the correct area here is the upper right hand corner to the drop down menu and choose a areas and locations then into the succeeding search bar). 
 
-The high fidelity prototype first click testing results:
+The high fidelity prototype first click test results:
 
+![Redesign first click outcomes](https://github.com/MichelePiot/Summitpost.org-Redesign/blob/master/FirstClick%20Testing%20Redesign.png)
+
+The high fidelity first click test task included one task that was the same for the initial website: search for Pike's Peak in Colorado. Because the mid fidelity testing phase concluded  
+Results from the high fidelity first click testing show users had full confidence 
