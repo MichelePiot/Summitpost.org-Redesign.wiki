@@ -14,4 +14,6 @@ The prompts used for IA testing are as follows:
 
 The results were received as follows: 
 
-![IATestingOutcomes](https://github.com/MichelePiot/Summitpost.org-Redesign/blob/master/IAtesting.png)
+![IA testingoutcomes](https://github.com/MichelePiot/Summitpost.org-Redesign/blob/master/IAtestingOutcomes.png)
+
+Within the planned information hierarchy (can be seen above) scenario 1 was the least successful when trying to find such information. This gave a clear understanding this information needed to be presented in a clearer manner for future testing/usability of the website. 
