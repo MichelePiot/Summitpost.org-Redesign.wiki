@@ -14,5 +14,6 @@ The high fidelity prototype first click test results:
 
 ![Redesign first click outcomes](https://github.com/MichelePiot/Summitpost.org-Redesign/blob/master/FirstClick%20Testing%20Redesign.png)
 
-The high fidelity first click test task included one task that was the same for the initial website: search for Pike's Peak in Colorado. Because the mid fidelity testing phase concluded  
-Results from the high fidelity first click testing show users had full confidence 
+*Side note: The high fidelity first click test task included one task that was the same for the initial website: search for Pike's Peak in Colorado. Because the mid fidelity functional salience testing phase concluded users deemed photos and top places were important, a second task was included for high fidelity testing phase for users to see the top photos of the day. 
+
+Results from the high fidelity first click testing show users had full confidence in being able to determine where to search for a location. The simplistic search bar in the redesign allowed users to easily be able to search for a location and find the information they would like to visit. 
