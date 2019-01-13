@@ -10,3 +10,4 @@ The semantic differential testing was conducted on each of the mockups above to 
 An example of results are as follows:
 
 ![semdiffoutcomes](https://github.com/MichelePiot/Summitpost.org-Redesign/blob/master/SemanticDiff.Testing-Mid%20fidelity.png)
+
