@@ -14,3 +14,4 @@ The prompts used for IA testing are as follows:
 
 The results were received as follows: 
 
+![IATestingOutcomes](https://github.com/MichelePiot/Summitpost.org-Redesign/blob/master/IAtesting.png)
