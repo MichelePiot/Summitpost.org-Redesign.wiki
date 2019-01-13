@@ -6,3 +6,4 @@ The key personas are able to use this website design to easily discover the desi
 
 The homepages offers a duel simplistic layout design. Users do not need to search store after store to find gear and still browse to find hiking routes and mountain ranges. This website can offer both desires which are easily decipherable. 
 
+![](https://github.com/MichelePiot/Summitpost.org-Redesign/blob/master/Final%20Design%20Prototype.png)
