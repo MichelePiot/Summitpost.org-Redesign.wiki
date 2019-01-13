@@ -3,7 +3,8 @@ Phase 2 testing included Informational Architecture testing to test the hypothes
 **Goal:** this type of testing was desired because a simple, discernible navigation and ease of use were key factors that were unclear in the original website design. IA testing will allow for a clear understanding of how the user chose their path to the desired outcome. 
 
 Shown here is the IA that was created for this testing:
- 
+
+![IA Testing](https://github.com/MichelePiot/Summitpost.org-Redesign/blob/master/IAtesting.png) 
 
 The prompts used for IA testing are as follows:
 
