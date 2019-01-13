@@ -10,4 +10,7 @@ The prompts used for IA testing are as follows:
 
 * You're traveling to Colorado and want to hike Long's Peak.  Where would you find more information about that?
 * You are looking for a tent so that you can go camping next weekend.  Where would you find one?
-* You are looking to connect with Joe Schmo, but we don't know what city he lives in, where would you be able to search for him?
+* You are looking to connect with Joe Smith, but we don't know what city he lives in, where would you be able to search for him?
+
+The results were received as follows: 
+
