@@ -8,7 +8,7 @@ The initial website first click test results:
 
 ![initial first click](https://github.com/MichelePiot/Summitpost.org-Redesign/blob/master/FirstClick%20Initial%20Website.png)
 
-Results from this test show that users' clicks were sporadic and show users were unsure of where to go with low confidence in the correct area (the correct area here is the upper right hand corner to the drop down menu and choose a areas and locations then into the succeeding search bar). 
+Results from this test show that users' clicks were sporadic and show users were unsure of where to go with low confidence in where to go to search for a location in the correct area (the correct area here is the upper right hand corner to the drop down menu and choose a areas and locations then into the succeeding search bar). The initial website includes two search bars with one taking an extra step for users to have to choose the correct drop down selection to bring them to mountain ranges rather than the default of mountains and rocks. 
 
 The high fidelity prototype first click test results:
 
